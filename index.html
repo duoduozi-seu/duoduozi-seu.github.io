@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yiduo Zhou / Homepage</title>
+  <meta name="description" content="Academic homepage of Yiduo Zhou, an undergraduate student in Robotics Engineering at Southeast University.">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <style>
+    /* 本地静态预览只隐藏模板的移动端折叠菜单按钮，主体布局完全交给原站 main.css。 */
+    .greedy-nav button {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="masthead">
+    <div class="masthead__inner-wrap">
+      <div class="masthead__menu">
+        <nav id="site-nav" class="greedy-nav">
+          <button><div class="navicon"></div></button>
+          <ul class="visible-links">
+            <li class="masthead__menu-item masthead__menu-item--lg"><a href="#">Yiduo Zhou / Homepage</a></li>
+            <li class="masthead__menu-item"><a href="#news">News</a></li>
+            <li class="masthead__menu-item"><a href="#experience">Experience</a></li>
+            <li class="masthead__menu-item"><a href="#publications">Pub</a></li>
+            <li class="masthead__menu-item"><a href="#awards">Awards</a></li>
+          </ul>
+          <ul class="hidden-links hidden"></ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div id="main" role="main">
+    <div class="sidebar sticky">
+      <div itemscope itemtype="http://schema.org/Person">
+        <div class="author__avatar">
+          <img src="images/yiduo-zhou-avatar.jpg" class="author__avatar" alt="Yiduo Zhou 周艺舵">
+        </div>
+        <div class="author__content">
+          <h3 class="author__name">Yiduo Zhou 周艺舵</h3>
+          <p class="author__bio">Undergraduate Student, Robotics Engineering</p>
+          <p>School of Automation, Southeast University</p>
+          <p>Nanjing, China</p>
+        </div>
+        <div class="author__urls-wrapper">
+          <button class="btn btn--inverse">Follow</button>
+          <ul class="author__urls social-icons">
+            <li><a href="mailto:213233816@seu.edu.cn"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+            <li><a href="https://github.com/duoduozi-seu"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+      <div class="page__inner-wrap">
+        <header></header>
+        <section class="page__content" itemprop="text">
+<h1 class="main-heading">Hi there <img src="images/Hi.gif" width="40px" alt="waving hand"> I am Yiduo Zhou.</h1>
+
+<p>I am a 2023 undergraduate student in Robotics Engineering at the School of Automation, Southeast University. My interests lie in robotic perception, LiDAR-inertial-visual mapping, 3D reconstruction, computer vision, embodied intelligence, and reinforcement learning.</p>
+
+<p>I enjoy building systems that connect perception algorithms with real robot platforms. My recent work focuses on incremental Gaussian mapping and LiDAR-camera calibration for multimodal robotic perception.</p>
+
+<h2>News</h2>
+<div id="news" class="news-box">
+  <ul class="news-list">
+    <li><span class="news-date"><em>2026.06</em></span> 🎉🎉 I submitted LIV-Surfel to IEEE Robotics and Automation Letters.</li>
+    <li><span class="news-date"><em>2026.05</em></span> 🎉🎉 Our team won Champion at RoboCup@Home China Open 2026.</li>
+    <li><span class="news-date"><em>2026.04</em></span> 🎉🎉 I received the SUMEC Scholarship.</li>
+    <li><span class="news-date"><em>2025.11</em></span> 🎉🎉 Our team won Champion at Jiangsu Robotics Competition.</li>
+    <li><span class="news-date"><em>2025.11</em></span> 🎉🎉 I received the Zhishan Student Scholarship, Southeast University.</li>
+    <li><span class="news-date"><em>2025.08</em></span> 🎉🎉 Our team won First Prize in the National Undergraduate Electronics Design Contest, Jiangsu Division.</li>
+    <li><span class="news-date"><em>2025.06</em></span> 🎉🎉 One paper accepted to CAC 2025.</li>
+  </ul>
+</div>
+
+<h2>Experience</h2>
+<div id="experience" class="experience-container">
+  <div class="experience-card">
+    <img class="experience-logo" src="images/seu-logo.svg" alt="Southeast University logo">
+    <div class="experience-info">
+      <strong>Southeast University</strong>
+      <span class="meta">2023.09 - 2027.06 expected</span>
+      <p>B.E. student in Robotics Engineering, School of Automation.</p>
+      <p class="muted">Overall GPA ranking: 11/54. Selected coursework includes Data Structures and Algorithms, C++ Programming, Signals and Systems, Robot Vision, Artificial Intelligence, Embedded Systems, and Autonomous Mobile Robots.</p>
+    </div>
+  </div>
+</div>
+
+<h2 id="publications">Publications</h2>
+<p><button class="pub-button active" onclick="filterPublications(event, 'core')">Core Publications</button>
+<button class="pub-button" onclick="filterPublications(event, 'list')">Full Publications List</button></p>
+
+<p class="publication-note">(&dagger; equal contribution &middot; * corresponding author)</p>
+
+<div id="core-publications" class="publication-view" data-publication-view="core">
+<div class="publication-card" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
+      <img src="images/net-pipeline.png" alt="LIV-Surfel network pipeline" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+    </div>
+      <div>
+        <strong>LIV-Surfel: Feed-Forward Surfel Regression for LiDAR-Inertial-Visual Incremental 2DGS Mapping</strong><br>
+        <i style="font-size: 13px;">
+          Puwei Zhao&dagger;, <strong>Yiduo Zhou&dagger;</strong>, Yiming Fan, Tong Shi, and Kun Qian*.
+        </i><br>
+        We propose a context-aware feed-forward surfel regression system for incremental 2D Gaussian Splatting, using point-aligned multi-view context and normal-guided rotation to predict high-quality 2DGS surfels for online mapping.
+        <br>
+        <b><i style="color:#83a1c7;">Submitted to IEEE Robotics and Automation Letters &nbsp;</i></b>
+      </div>
+  </div>
+</div>
+
+<div class="publication-card" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
+      <img src="images/cac-calibration-figure.png" alt="Biorthogonal planar calibration board" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+    </div>
+      <div>
+        <strong>Automatic Extrinsic Calibration of LiDAR and Camera Via Decoupled Optimization Using Biorthogonal Planes</strong><br>
+        <i style="font-size: 13px;">
+          Puwei Zhao&dagger;, <strong>Yiduo Zhou&dagger;</strong>, Yiming Fan, Xiaohan Ma, and Kun Qian*.
+        </i><br>
+        We present an automatic LiDAR-camera extrinsic calibration method based on biorthogonal plane features and decoupled geometric constraints, reducing parameter coupling during nonlinear optimization.
+        <br>
+        <b><i style="color:#83a1c7;">CAC 2025 &nbsp;</i></b>
+        <a href="/files/cac-2025-lidar-camera-calibration.pdf"><em>[PDF]</em></a>
+      </div>
+  </div>
+</div>
+</div>
+
+<div id="full-publications" class="publication-view" data-publication-view="list" hidden>
+  <ul class="full-publication-list">
+    <li>
+      <span class="pub-list-badge">RAL submitted</span>
+      <span class="pub-list-title">LIV-Surfel: Feed-Forward Surfel Regression for LiDAR-Inertial-Visual Incremental 2DGS Mapping</span><br>
+      <span class="pub-list-authors">Puwei Zhao&dagger;, <strong>Yiduo Zhou&dagger;</strong>, Yiming Fan, Tong Shi, and Kun Qian*.</span>
+    </li>
+    <li>
+      <span class="pub-list-badge">CAC 2025</span>
+      <span class="pub-list-title">Automatic Extrinsic Calibration of LiDAR and Camera Via Decoupled Optimization Using Biorthogonal Planes</span><br>
+      <span class="pub-list-authors">Puwei Zhao&dagger;, <strong>Yiduo Zhou&dagger;</strong>, Yiming Fan, Xiaohan Ma, and Kun Qian*.</span>
+      <span class="pub-list-links"><a href="/files/cac-2025-lidar-camera-calibration.pdf">[PDF]</a></span>
+    </li>
+  </ul>
+</div>
+
+<!-- 论文列表按钮保留模板的切换行为，默认展示核心论文卡片。 -->
+<script>
+  function filterPublications(event, view) {
+    const coreView = document.getElementById('core-publications');
+    const listView = document.getElementById('full-publications');
+    const buttons = document.querySelectorAll('.pub-button');
+    const showList = view === 'list';
+    coreView.hidden = showList;
+    listView.hidden = !showList;
+    buttons.forEach((button) => button.classList.remove('active'));
+    event.currentTarget.classList.add('active');
+  }
+</script>
+
+<h2>Awards</h2>
+<div id="awards" class="award-list">
+  <div class="award-item">
+    <span class="award-year">2026.05</span>
+    <span><strong>Champion</strong>, RoboCup@Home China Open 2026</span>
+  </div>
+  <div class="award-item">
+    <span class="award-year">2026.04</span>
+    <span><strong>SUMEC Scholarship</strong></span>
+  </div>
+  <div class="award-item">
+    <span class="award-year">2025.11</span>
+    <span><strong>Champion</strong>, Jiangsu Robotics Competition</span>
+  </div>
+  <div class="award-item">
+    <span class="award-year">2025.11</span>
+    <span><strong>Zhishan Student Scholarship</strong>, Southeast University</span>
+  </div>
+  <div class="award-item">
+    <span class="award-year">2025.08</span>
+    <span><strong>First Prize</strong>, National Undergraduate Electronics Design Contest, Jiangsu Division</span>
+  </div>
+</div>
+
+        </section>
+        <footer class="page__meta"></footer>
+      </div>
+    </article>
+  </div>
+</body>
+</html>
