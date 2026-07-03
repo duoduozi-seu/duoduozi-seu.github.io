@@ -7,19 +7,13 @@
   <meta name="description" content="Academic homepage of Yiduo Zhou, an undergraduate student in Robotics Engineering at Southeast University.">
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="assets/css/home.css">
-  <style>
-    /* 本地静态预览只隐藏模板的移动端折叠菜单按钮，主体布局完全交给原站 main.css。 */
-    .greedy-nav button {
-      display: none;
-    }
-  </style>
 </head>
 <body>
   <div class="masthead">
     <div class="masthead__inner-wrap">
       <div class="masthead__menu">
         <nav id="site-nav" class="greedy-nav">
-          <button><div class="navicon"></div></button>
+          <button aria-label="Toggle navigation" type="button"><div class="navicon"></div></button>
           <ul class="visible-links">
             <li class="masthead__menu-item masthead__menu-item--lg"><a href="#">Yiduo Zhou / Homepage</a></li>
             <li class="masthead__menu-item"><a href="#news">News</a></li>
@@ -27,7 +21,12 @@
             <li class="masthead__menu-item"><a href="#publications">Pub</a></li>
             <li class="masthead__menu-item"><a href="#awards">Awards</a></li>
           </ul>
-          <ul class="hidden-links hidden"></ul>
+          <ul class="hidden-links hidden">
+            <li class="masthead__menu-item"><a href="#news">News</a></li>
+            <li class="masthead__menu-item"><a href="#experience">Experience</a></li>
+            <li class="masthead__menu-item"><a href="#publications">Pub</a></li>
+            <li class="masthead__menu-item"><a href="#awards">Awards</a></li>
+          </ul>
         </nav>
       </div>
     </div>
@@ -148,7 +147,7 @@
   </ul>
 </div>
 
-<!-- 论文列表按钮保留模板的切换行为，默认展示核心论文卡片。 -->
+
 <script>
   function filterPublications(event, view) {
     const coreView = document.getElementById('core-publications');
@@ -191,5 +190,29 @@
       </div>
     </article>
   </div>
+  <script>
+    const siteNav = document.getElementById('site-nav');
+    const menuButton = siteNav.querySelector('button');
+    const hiddenLinks = siteNav.querySelector('.hidden-links');
+
+    menuButton.addEventListener('click', () => {
+      hiddenLinks.classList.toggle('hidden');
+      menuButton.classList.toggle('close');
+    });
+
+    hiddenLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        hiddenLinks.classList.add('hidden');
+        menuButton.classList.remove('close');
+      });
+    });
+
+    const authorUrlsWrapper = document.querySelector('.author__urls-wrapper');
+    const authorUrlsButton = authorUrlsWrapper.querySelector('button');
+
+    authorUrlsButton.addEventListener('click', () => {
+      authorUrlsWrapper.classList.toggle('is-open');
+    });
+  </script>
 </body>
 </html>

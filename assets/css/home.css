@@ -10,7 +10,7 @@
         scroll-margin-top: 80px;
     }
   
-      /* ===== 新闻滚动区域 ===== */
+      
     .news-box {
       max-height: 220px;
       overflow-y: auto;
@@ -71,8 +71,8 @@
     }
     .experience-container {
         display: flex;
-        flex-direction: column; /* 纵向堆叠经历卡片。 */
-        gap: 20px; /* 保持卡片之间的间距。 */
+        flex-direction: column; 
+        gap: 20px; 
     }
     .experience-card {
         box-sizing: border-box;
@@ -167,7 +167,7 @@
         border-color: #ca6f6f;
     }
 
-    /* 论文说明行保留类名供校验定位，排版继承原站段落默认行高。 */
+    
     .publication-note {
         color: inherit;
     }
@@ -331,7 +331,7 @@
             text-decoration: underline;
         }
 
-        /* 保持头像完整比例显示，避免证件照被裁成方形或圆形。 */
+        
         .author__avatar img,
         .profile img {
             width: 180px !important;
@@ -342,7 +342,7 @@
             object-position: center top !important;
         }
 
-        /* 真实论文图多为宽图，卡片中保持完整图面，避免裁掉 pipeline 文字。 */
+        
         .pub-media-rotator {
             position: relative;
             width: 320px;
@@ -382,7 +382,7 @@
             margin: 6px 0 0;
         }
 
-        /* 奖项列表使用年份列，避免信息挤成一团。 */
+        
         .award-list {
             margin-top: 12px;
         }
@@ -403,4 +403,131 @@
             font-style: italic;
             font-weight: 800;
             white-space: nowrap;
+        }
+
+        
+        .greedy-nav button {
+            display: none;
+        }
+
+        @media (max-width: 57.8125em) {
+            
+            .masthead__inner-wrap {
+                padding: 1em;
+            }
+
+            .greedy-nav {
+                min-width: 0;
+            }
+
+            .greedy-nav button {
+                display: block;
+                top: 0;
+            }
+
+            .greedy-nav .visible-links {
+                display: block;
+                padding-right: 3.25rem;
+            }
+
+            .greedy-nav .visible-links .masthead__menu-item {
+                display: none;
+            }
+
+            .greedy-nav .visible-links .masthead__menu-item--lg {
+                display: block;
+                padding-right: 0;
+                white-space: nowrap;
+            }
+
+            .greedy-nav .visible-links .masthead__menu-item--lg a {
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .greedy-nav .hidden-links {
+                right: 0;
+                margin-top: 12px;
+                min-width: 12rem;
+            }
+
+            
+            .sidebar div.author__avatar {
+                display: table-cell;
+                width: 64px !important;
+                vertical-align: top;
+            }
+
+            .sidebar div.author__avatar img.author__avatar {
+                width: 56px !important;
+                height: auto !important;
+                max-height: 72px !important;
+                padding: 0 !important;
+                border: 0 !important;
+                border-radius: 6px !important;
+                object-fit: contain !important;
+                object-position: center top !important;
+            }
+
+            .author__content {
+                display: table-cell;
+                min-width: 0;
+                padding-left: 12px;
+                padding-right: 12px;
+                vertical-align: top;
+            }
+
+            .author__content p {
+                margin-top: 0.35rem;
+                margin-bottom: 0;
+            }
+
+            .author__urls-wrapper {
+                display: table-cell;
+                width: 84px;
+                vertical-align: middle;
+            }
+
+            .author__urls-wrapper button {
+                display: inline-block;
+                padding: 0.45em 0.8em;
+            }
+
+            .author__urls {
+                right: 0;
+            }
+
+            .page__content {
+                overflow-wrap: anywhere;
+            }
+
+            .main-heading {
+                font-size: 1.45em;
+                line-height: 1.25;
+            }
+
+            .news-box {
+                max-height: 250px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            
+            .author__content {
+                padding-left: 10px;
+                padding-right: 8px;
+            }
+
+            .author__content .author__name {
+                line-height: 1.15;
+            }
+
+            .author__urls-wrapper {
+                width: 76px;
+            }
+
+            .author__urls-wrapper button {
+                padding-left: 0.7em;
+                padding-right: 0.7em;
+            }
         }
